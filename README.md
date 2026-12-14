@@ -1,45 +1,69 @@
-<h1 align="center">Hi 👋, I'm Sohaib Shafiq</h1>
 
-<h3 align="center">Aspiring Software Developer | Frontend Developer</h3>
+<h1 align="center">Sohaib Shafiq</h1>
+
+<h3 align="center">
+  Aspiring Software Developer | Frontend Developer
+</h3>
 
 <p align="center">
   Building modern, responsive and user-friendly web experiences.
+  Passionate about technology, problem-solving and continuous learning.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=sohaibshafiq01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## About Me
 
-- 🎓 BS Computer Science Student
-- 💻 Interested in Frontend Web Development
-- 🌱 Currently learning Python & Django
-- 🚀 Building real-world web development projects
-- 🤝 3+ Years of US Client Communication Experience
-- 🎯 Always learning, improving and exploring new technologies
+I'm a BS Computer Science student passionate about web development and software engineering.
 
-### 🛠️ Languages & Technologies
+- Currently focused on Frontend Web Development.
+- Skilled in HTML, CSS, JavaScript and modern CSS frameworks.
+- Currently learning Python and Django.
+- Working on practical projects to improve my development skills.
+- Bringing 3+ years of US client communication experience.
+- Always exploring new technologies and opportunities to grow.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,python,django,git,github,vscode" />
+## Technical Skills
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" />
 </p>
 
-### 🚀 Featured Projects
+**Currently Learning**
 
-**MediSync AI**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django" />
+</p>
 
-An AI-powered medicine reminder and health assistant designed to make medication management easier.
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## Featured Projects
+
+### MediSync AI
+
+An AI-powered medicine reminder and health assistant designed to simplify medication management.
 
 - Smart prescription management
 - Medication tracking and reminders
 - AI-powered health assistance
 
-### 📊 GitHub Statistics
+*Currently developing as an academic project.*
+
+---
+
+## GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sohaibshafiq01&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
@@ -52,10 +76,14 @@ An AI-powered medicine reminder and health assistant designed to make medication
 
 ---
 
+## Connect With Me
+
 <p align="center">
-  <i>Learning. Building. Growing.</i>
+  <a href="www.linkedin.com/in/sohaib-shafiq-484a793b0">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
-  Thanks for visiting my profile! 
+  <i>Learning • Building • Growing</i>
 </p>
