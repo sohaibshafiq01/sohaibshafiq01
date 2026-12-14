@@ -1,4 +1,3 @@
-
 <h1 align="center">Sohaib Shafiq</h1>
 
 <h3 align="center">
@@ -51,13 +50,36 @@ I'm a BS Computer Science student passionate about web development and software 
 
 ## Featured Projects
 
-### MediSync AI
+### 🌌 NOVA — Personal Productivity Workspace
+
+A modern task management application designed to help users organize daily activities, manage priorities and track productivity.
+
+**Key Features**
+- Add, edit and delete tasks.
+- Organize tasks into Work, Personal and Study categories.
+- Mark important and completed tasks.
+- Search and filter tasks.
+- Save tasks using browser Local Storage.
+- Modern Dark Midnight Navy interface.
+
+**Tech Stack:** HTML5 | CSS3 | JavaScript | Local Storage
+
+<p>
+  <a href="https://github.com/sohaibshafiq01/NOVA-Productivity-App">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+  </a>
+  <a href="https://sohaibshafiq01.github.io/NOVA-Productivity-App/">
+    <img src="https://img.shields.io/badge/Live-Demo-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+  </a>
+</p>
+
+### 🩺 MediSync AI — AI-Powered Health Assistant
 
 An AI-powered medicine reminder and health assistant designed to simplify medication management.
 
-- Smart prescription management
-- Medication tracking and reminders
-- AI-powered health assistance
+- Smart prescription management.
+- Medication tracking and reminders.
+- AI-powered health assistance.
 
 *Currently developing as an academic project.*
 
@@ -82,8 +104,15 @@ An AI-powered medicine reminder and health assistant designed to simplify medica
   <a href="https://www.linkedin.com/in/sohaib-shafiq-484a793b0/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://github.com/sohaibshafiq01" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 <p align="center">
   <i>Learning • Building • Growing</i>
+</p>
+
+<p align="center">
+  ⭐ If you like my projects, consider giving them a star!
 </p>
