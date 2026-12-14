@@ -23,7 +23,7 @@ I'm a BS Computer Science student passionate about web development and software 
 - Currently focused on Frontend Web Development.
 - Skilled in HTML, CSS, JavaScript and modern CSS frameworks.
 - Currently learning Python and Django.
-- Working on practical projects to improve my development skills.
+- Building practical projects to strengthen my development skills.
 - Bringing 3+ years of US client communication experience.
 - Always exploring new technologies and opportunities to grow.
 
@@ -32,19 +32,19 @@ I'm a BS Computer Science student passionate about web development and software 
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" alt="Frontend Skills" />
 </p>
 
 **Currently Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django" />
+  <img src="https://skillicons.dev/icons?i=python,django" alt="Currently Learning" />
 </p>
 
 **Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools and Platforms" />
 </p>
 
 ---
@@ -66,12 +66,12 @@ An AI-powered medicine reminder and health assistant designed to simplify medica
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sohaibshafiq01&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohaibshafiq01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sohaibshafiq01&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohaibshafiq01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sohaibshafiq01&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=sohaibshafiq01&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -79,8 +79,8 @@ An AI-powered medicine reminder and health assistant designed to simplify medica
 ## Connect With Me
 
 <p align="center">
-  <a href="www.linkedin.com/in/sohaib-shafiq-484a793b0">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/sohaib-shafiq-484a793b0/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
