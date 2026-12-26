@@ -83,6 +83,28 @@ An AI-powered medicine reminder and health assistant designed to simplify medica
 
 *Currently developing as an academic project.*
 
+### 💱 MONVEX — Currency Converter
+
+A modern currency converter built to provide quick and accurate currency conversions with real-time exchange rates through a clean and responsive interface.
+
+**Key Features**
+- Convert between 25 different currencies.
+- Fetch real-time exchange rates using ExchangeRate-API.
+- Dynamic country flags based on selected currencies.
+- Swap currencies with a single click.
+- Responsive design for desktop and mobile devices.
+- Modern Emerald and Charcoal interface.
+
+**Tech Stack:** HTML5 | CSS3 | JavaScript | ExchangeRate-API
+
+<p>
+  <a href="https://github.com/sohaibshafiq01/MONVEX-Currency-Converter">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+  </a>
+  <a href="https://sohaibshafiq01.github.io/MONVEX-Currency-Converter/">
+    <img src="https://img.shields.io/badge/Live-Demo-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+  </a>
+</p>
 ---
 
 ## GitHub Statistics
