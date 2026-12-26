@@ -105,7 +105,7 @@ A modern currency converter built to provide quick and accurate currency convers
     <img src="https://img.shields.io/badge/Live-Demo-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
   </a>
 </p>
----
+
 
 ## GitHub Statistics
 
